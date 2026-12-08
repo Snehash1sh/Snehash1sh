@@ -1,37 +1,23 @@
-# Hi, I am Snehashish Das!
+# Hi, I'm Snehashish Das 👋
 
-## About Me
+Student at **K.R Mangalam University** (Batch 2026-2030), learning Linux, Bash and Git.
 
-- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026–30)
+## Skills
 
-- Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
+| Area | Technologies |
+|------|--------------|
+| Operating Systems | Linux (Fedora, Ubuntu) |
+| Scripting | Bash |
+| Version Control | Git, GitHub |
+| Web / APIs | HTML, CSS, REST APIs, curl, jq |
 
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
+## Projects
 
-## Technical Skills
+| Project | Description |
+|---------|-------------|
+| [DeveloperPortfolio](https://github.com/Snehash1sh/DeveloperPortfolio) | Capstone with Linux, shell scripts, API work and portfolio website |
 
-| Category | Technologies |
+## Connect
 
-|------------|-----------------------------------------------------|
-
-| Languages | Python (Beginner), Bash / Shell Scripting |
-
-| Tools | Git, GitHub, VS Code, Linux Terminal, Postman |
-
-| Concepts | File Systems, Process Management, REST APIs, Markdown |
-
-## Featured Projects
-
-- [CSE103 Lab — LAB 3](https://github.com/snehash1sh/cse103-lab-LAB3)
-
-Git workflows, API interaction, and Markdown documentation
-
-## Currently Working On
-
-- Semester 1 lab projects and building daily problem-solving habits
-
-## Connect With Me
-
-- LinkedIn : https://www.linkedin.com/in/snehashish-das-5725a1431/
-
-- Email : 2601010060@krmu.edu.in
+- LinkedIn: https://www.linkedin.com/in/snehashish-das-5725a1431/
+- Portfolio: https://Snehash1sh.github.io/DeveloperPortfolio
